@@ -12602,6 +12602,84 @@
           </coordinates>
         </Point>
       </Placemark>
+      <Placemark>
+        <name>令和8年12月2日(三ツ割三丁目)</name>
+        <description><![CDATA[出没区分: 01 目撃<br>名前: 令和8年12月2日<br>出没時間: 1:17<br>成獣/幼獣: 不明<br>頭数: 1頭<br>発生地域: 三ツ割三丁目<br>緯度: 39.72178158<br>経度: 141.1584131<br>説明: 住宅地内でクマ１頭を目撃。西に向かって移動していった。]]></description>
+        <styleUrl>#icon-1759-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="出没区分">
+            <value>01 目撃</value>
+          </Data>
+          <Data name="名前">
+            <value>令和8年12月2日</value>
+          </Data>
+          <Data name="出没時間">
+            <value>1:17</value>
+          </Data>
+          <Data name="成獣/幼獣">
+            <value>不明</value>
+          </Data>
+          <Data name="頭数">
+            <value>1頭</value>
+          </Data>
+          <Data name="発生地域">
+            <value>三ツ割三丁目</value>
+          </Data>
+          <Data name="緯度">
+            <value>39.72178158</value>
+          </Data>
+          <Data name="経度">
+            <value>141.1584131</value>
+          </Data>
+          <Data name="説明">
+            <value>住宅地内でクマ１頭を目撃。西に向かって移動していった。</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            141.1584131,39.72178158,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>令和8年12月2日(上田字岩脇)</name>
+        <description><![CDATA[出没区分: 01 目撃<br>名前: 令和8年12月2日<br>出没時間: 7:23<br>成獣/幼獣: 不明<br>頭数: 1頭<br>発生地域: 上田字岩脇<br>緯度: 39.74861698<br>経度: 141.1500859<br>説明: 事業所周辺でクマ１頭を目撃。東に向かって移動していった。]]></description>
+        <styleUrl>#icon-1759-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="出没区分">
+            <value>01 目撃</value>
+          </Data>
+          <Data name="名前">
+            <value>令和8年12月2日</value>
+          </Data>
+          <Data name="出没時間">
+            <value>7:23</value>
+          </Data>
+          <Data name="成獣/幼獣">
+            <value>不明</value>
+          </Data>
+          <Data name="頭数">
+            <value>1頭</value>
+          </Data>
+          <Data name="発生地域">
+            <value>上田字岩脇</value>
+          </Data>
+          <Data name="緯度">
+            <value>39.74861698</value>
+          </Data>
+          <Data name="経度">
+            <value>141.1500859</value>
+          </Data>
+          <Data name="説明">
+            <value>事業所周辺でクマ１頭を目撃。東に向かって移動していった。</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            141.1500859,39.74861698,0
+          </coordinates>
+        </Point>
+      </Placemark>
     </Folder>
   </Document>
 </kml>
